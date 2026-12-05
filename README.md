@@ -9,6 +9,11 @@ cCreative2025에서 운영하는 앱·서비스의 법적 문서 모음.
 - [지원](./haru/)
 - [개인정보처리방침](./haru/privacy.md)
 
+### [harumalsseum](./harumalsseum/) — 하루말씀 (오늘의 말씀 카드)
+
+- [지원](./harumalsseum/)
+- [개인정보처리방침](./harumalsseum/privacy.md)
+
 ### [trip](./trip/) — 출장갈때 (출장·여행 관리)
 
 - [지원](./trip/)
