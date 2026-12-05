@@ -14,6 +14,11 @@ cCreative2025에서 운영하는 앱·서비스의 법적 문서 모음.
 - [지원](./harumalsseum/)
 - [개인정보처리방침](./harumalsseum/privacy.md)
 
+### [harutongdok](./harutongdok/) — 하루통독 (1년 성경 통독)
+
+- [지원](./harutongdok/)
+- [개인정보처리방침](./harutongdok/privacy.md)
+
 ### [trip](./trip/) — 출장갈때 (출장·여행 관리)
 
 - [지원](./trip/)
