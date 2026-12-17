@@ -4,6 +4,11 @@ cCreative2025에서 운영하는 앱·서비스의 법적 문서 모음.
 
 ## 앱별 문서
 
+### [campaign](./campaign/) — 체험단알리미 (쿠팡 체험단 일정·알림)
+
+- [지원](./campaign/)
+- [개인정보처리방침](./campaign/privacy.md)
+
 ### [haru](./haru/) — 하루말씀 (큐티 노트)
 
 - [지원](./haru/)
