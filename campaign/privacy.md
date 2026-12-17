@@ -1,6 +1,6 @@
 # 체험단알리미 개인정보처리방침
 
-**시행일**: 2026년 12월 17일
+**시행일**: 2026년 12월 18일 (안드로이드 광고 추가)
 
 **라운지스(Loungees)**(대표자: 김대현, 이하 "운영자")는 쿠팡 체험단 일정·알림 앱 **"체험단알리미"**(이하 "서비스")를 운영합니다. 체험단알리미는 **회원가입·로그인이 없는 앱**이며, 이용자가 적은 내 리스트(상품명·링크·메모·당첨일·금액)는 **이용자의 기기 안에만 저장**됩니다. 체험단알리미는 쿠팡과 관련 없는 개인 제작 앱입니다.
 
@@ -31,7 +31,11 @@
 
 ## 4. 결제
 
-구독과 이용권 결제는 **Apple(App Store)** 이 처리하며, 운영자는 카드 정보를 받지 않습니다. 이용권 키를 발급할 때 Apple이 서명한 거래 정보(거래 번호·상품)를 확인하고, 같은 거래에 키가 두 번 나가지 않도록 거래 번호를 키와 함께 보관합니다. 구독 해지는 기기의 설정 → Apple ID → 구독에서 할 수 있습니다.
+아이폰의 구독과 이용권 결제는 **Apple(App Store)** 이 처리하며, 운영자는 카드 정보를 받지 않습니다. 이용권 키를 발급할 때 Apple이 서명한 거래 정보(거래 번호·상품)를 확인하고, 같은 거래에 키가 두 번 나가지 않도록 거래 번호를 키와 함께 보관합니다. 구독 해지는 기기의 설정 → Apple ID → 구독에서 할 수 있습니다.
+
+## 4-1. 광고 (안드로이드)
+
+안드로이드 앱은 이용자가 [광고 보고 알림권 받기]를 누를 때만 **Google AdMob** 보상형 광고를 보여 줍니다. 광고를 보여 주고 부정 클릭을 막기 위해 Google이 **광고 ID, 기기·앱 정보, 대략적인 위치(IP 기반)** 를 처리할 수 있습니다. 운영자는 이 정보를 받지 않습니다. 맞춤 광고는 기기의 설정 → Google → 광고에서 끄거나 광고 ID를 삭제할 수 있습니다. 알림권 알림(당일 아침·오픈 직전)은 기기에서 예약되며 서버로 보내지 않습니다.
 
 ## 5. 기기 권한
 
@@ -48,6 +52,7 @@
 | Supabase Inc. | 2·3항의 서버 정보 | 서버 운영(데이터 저장) |
 | Expo(650 Industries) / Apple | 푸시 토큰, 알림 내용 | 푸시 알림 전달 |
 | 쿠팡 파트너스 API | 상품번호·상품명 (기기 정보 없음) | 상품 사진·가격 검색 |
+| Google(AdMob) | 광고 ID, 기기·앱 정보, IP | 안드로이드 보상형 광고 게재 (4-1항) |
 
 ## 7. 삭제
 
@@ -70,5 +75,6 @@
 - Our server (Supabase) stores a hashed random device ID, push token, device type, app version and notification settings to send reminders.
 - Product numbers/names of list items without a photo are sent to look up the photo and price via the Coupang Partners API; these are not linked to your device.
 - If you add a "1-year summary" key and agree, order date, product name, product number, link, price and a hashed account value found by our PC Chrome extension are kept for 1 year so the app can import them.
+- Android: rewarded ads by Google AdMob only when you tap "watch an ad"; Google may process the advertising ID, device/app info and IP. We do not receive it.
 - Payments are handled by Apple. We keep the transaction ID with the issued key to prevent duplicates.
 - Delete requests: support@loungees.net
