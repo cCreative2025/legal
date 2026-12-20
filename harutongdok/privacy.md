@@ -1,23 +1,37 @@
 # 하루통독 개인정보처리방침
 
-**시행일**: 2026년 12월 5일
+**시행일**: 2026년 12월 21일 (이전: 2026년 12월 5일)
 
-**라운지스(Loungees)**(이하 "운영자")는 성경 통독 앱 **"하루통독"**(이하 "서비스")을 운영합니다. 하루통독은 **회원가입·로그인과 서버가 없는 앱**입니다. 이용자의 기록은 운영자에게 전송되지 않고 이용자의 기기 안에만 저장됩니다.
+**라운지스(Loungees)**(이하 "운영자")는 성경 통독 앱 **"하루통독"**(이하 "서비스")을 운영합니다. 하루통독은 **회원가입·로그인이 없는 앱**입니다. 읽은 기록과 설정은 이용자의 기기 안에만 저장되고, 앱을 더 낫게 만들기 위한 **익명 사용 기록**만 운영자에게 전송됩니다.
 
 - **상호**: 라운지스(Loungees)
 - **이메일**: support@loungees.net
 
 ---
 
-## 1. 수집하는 개인정보
+## 1. 수집하는 정보
 
-운영자는 이용자의 개인정보를 **수집·저장·전송하지 않습니다.** 광고·분석·추적 도구도 사용하지 않습니다.
+운영자는 이름·이메일·전화번호·위치·연락처 같은 **개인정보를 수집하지 않습니다.** 광고·추적 도구도 사용하지 않습니다.
 
 통독 계획, 읽은 장과 날짜, 읽기 모드·소리 같은 설정은 **이용자의 기기 안에만** 저장됩니다.
 
+### 익명 사용 기록
+
+앱이 어떻게 쓰이는지 알고 개선하기 위해, 아래 정보만 운영자의 서버(Supabase)로 보냅니다.
+
+| 항목 | 내용 |
+|---|---|
+| 기기 임의 ID | 앱을 처음 열 때 기기 안에서 만든 무작위 값. 서버에는 이 값을 한 번 더 바꾼 값(해시)만 저장 |
+| 사용 기록 | 앱 열기, 화면 이동, 장 읽기 시작·끝, 하루 분량 완료, 그림 열기, 앱을 나갈 때 마지막으로 본 장·화면 |
+| 기기 정보 | 앱 버전, 운영체제(iOS·Android), 기록 시각 |
+
+- 이 기록은 **어느 개인과도 연결되지 않으며**, 광고나 다른 회사·앱과의 추적에 쓰지 않습니다.
+- 통계(이용자 수, 다시 찾는 비율, 많이 읽는 곳 등)를 보는 데만 쓰고, **1년이 지나면 자동으로 삭제**합니다.
+- 인터넷이 없을 때는 기기에 모아 두었다가 나중에 보내며, 보내지 못해도 앱 사용에는 영향이 없습니다.
+
 ## 2. 기기 권한
 
-하루통독은 사진·알림·위치·연락처 등 어떤 기기 권한도 요청하지 않습니다. 성경 본문은 앱 안에 담겨 있어 읽을 때 인터넷 통신이 일어나지 않습니다.
+하루통독은 사진·알림·위치·연락처 등 어떤 기기 권한도 요청하지 않습니다. 성경 본문은 앱 안에 담겨 있어 인터넷 없이 읽을 수 있습니다.
 
 ## 3. 응원(인앱결제)
 
@@ -29,15 +43,15 @@
 
 ## 5. 데이터 보관 및 삭제
 
-모든 기록은 이용자의 기기에만 있습니다. **앱을 삭제하면 기록이 함께 삭제**되며 되살릴 수 없습니다.
+기기 안의 기록은 **앱을 삭제하면 함께 삭제**되며 되살릴 수 없습니다. 앱을 다시 설치하면 새 기기 임의 ID가 만들어집니다. 서버의 익명 사용 기록은 개인을 알아볼 수 없어 개별로 찾아 지울 수 없고, 1년 뒤 자동으로 삭제됩니다.
 
 ## 6. 제3자 제공 및 위탁
 
-운영자는 이용자의 정보를 제3자에게 제공하거나 처리를 위탁하지 않습니다.
+운영자는 이용자의 정보를 제3자에게 제공하지 않습니다. 익명 사용 기록의 저장은 Supabase Inc.(데이터베이스 호스팅)에 맡깁니다.
 
 ## 7. 아동의 개인정보
 
-하루통독은 어떤 개인정보도 수집하지 않으므로, 만 14세 미만 아동의 개인정보도 수집하지 않습니다.
+하루통독은 개인정보를 수집하지 않으므로, 만 14세 미만 아동의 개인정보도 수집하지 않습니다.
 
 ## 8. 방침 변경
 
@@ -51,10 +65,11 @@
 
 # Haru Tongdok Privacy Policy (English)
 
-**Effective**: December 5, 2026 · Operator: Loungees · support@loungees.net
+**Effective**: December 21, 2026 · Operator: Loungees · support@loungees.net
 
-- Haru Tongdok has **no account, no login and no server**. We do not collect, store or transmit any personal data, and we use no ads, analytics or tracking.
+- Haru Tongdok has **no account and no login**. We do not collect any personal data (name, email, phone, location, contacts) and use no ads or tracking.
 - Your reading plan, the chapters you've read and your settings stay **only on your device**. Deleting the app deletes them.
+- **Anonymous usage data**: a random ID created on your device (stored on our server only as a hash), app version, OS, and in-app events such as app opens, screens viewed, chapters started/finished, daily reading completed, figures opened. It is not linked to your identity, not used for tracking or ads, used only for aggregate statistics, and deleted automatically after one year. Hosted on Supabase.
 - The app requests **no device permissions**. The Bible text is bundled in the app.
 - **Support (in-app purchase)**: processed by the App Store or Google Play. We never receive your payment details.
 - **Shopping links (Korea only)**: Coupang Partners links; we may earn a commission. Coupang's privacy policy applies on their site.
