@@ -29,6 +29,11 @@ cCreative2025에서 운영하는 앱·서비스의 법적 문서 모음.
 - [지원](./modeshot/)
 - [개인정보처리방침](./modeshot/privacy.md)
 
+### [tesway](./tesway/) — Tesway (테슬라 구매·인도 대기·차량 관리)
+
+- [지원](./tesway/)
+- [개인정보처리방침](./tesway/privacy.md)
+
 ### [trip](./trip/) — 출장갈때 (출장·여행 관리)
 
 - [지원](./trip/)
