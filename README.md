@@ -24,6 +24,11 @@ cCreative2025에서 운영하는 앱·서비스의 법적 문서 모음.
 - [지원](./harutongdok/)
 - [개인정보처리방침](./harutongdok/privacy.md)
 
+### [haruyebae](./haruyebae/) — 하루예배 (가정예배)
+
+- [지원](./haruyebae/)
+- [개인정보처리방침](./haruyebae/privacy.md)
+
 ### [modeshot](./modeshot/) — 모드샷 (사진 → 구글 드라이브 전송)
 
 - [지원](./modeshot/)
